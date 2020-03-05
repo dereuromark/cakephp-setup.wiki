@@ -3,8 +3,8 @@
 | Setup plugin | branch | CakePHP core | PHP min |
 |---|---|---|---|
 |0.x [EOL] | cake2 |2.x|PHP 5.4|
-|1.x | master |3.x|PHP 5.6|
-|2.x (planned) | cake4 |4.x|PHP 7.2|
+|1.x | cake3 | 3.x |PHP 5.6|
+|2.x | master | 4.x |PHP 7.2|
 
 ## Useful tips on how to leverage the Setup plugin and its functionality:
 - [moving-a-cakephp-app/](http://www.dereuromark.de/2013/09/29/moving-a-cakephp-app/)
